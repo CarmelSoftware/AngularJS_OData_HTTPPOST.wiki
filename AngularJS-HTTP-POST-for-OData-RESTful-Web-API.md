@@ -8,6 +8,7 @@ This App takes just 10 minutes to be built, and looks as follows:
 
 
 
-More info, and a complete step by step Tutorial: Make HTTP GET requests with pagination to OData WebAPI RESTful service
+More info, and a complete step by step Tutorial: 
+[http://angularjsclub.blogspot.com/2015/02/make-post-requests-odata-web-api-restful-service-using-http-angularjs.html](http://angularjsclub.blogspot.com/2015/02/make-post-requests-odata-web-api-restful-service-using-http-angularjs.html)
 
 For the insights of the OData REST Web API, see a Tutorial at: http://themvcclub.blogspot.co.il/
