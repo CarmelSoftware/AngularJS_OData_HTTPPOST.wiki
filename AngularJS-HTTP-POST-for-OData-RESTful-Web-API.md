@@ -1,8 +1,8 @@
-Welcome to the AngularJS_OData_HTTPGET Project! by Carmel Schvartzman
+Welcome to the AngularJS OData HTTP POST Project! by Carmel Schvartzman
 
-This Repository contains everything you need for creating your AngularJS SPA application, connected to an OData RESTful Web API service.
+This Repository contains everything you need for creating your AngularJS SPA application, connected to an OData RESTful Web API service, and send HTTP GET and HTTP POST requests to the Web Service.
 
-This App takes just 10 minutes to be built, and looks as follows: 
+This App takes just 20 minutes to be built, and looks as follows: 
 
 
 
